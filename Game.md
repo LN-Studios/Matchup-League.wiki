@@ -1,5 +1,5 @@
 ## Overview
-Game is an Entity class that represents a single game.
+Game is an [Entity](https://github.com/lognog2/Matchup-League/wiki/Entities) class that represents a single game.
 
 ### Variables
 - `int GID` Primary key; Auto-generated integer that uniquely identifies a game.
