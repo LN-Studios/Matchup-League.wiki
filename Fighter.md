@@ -1,5 +1,5 @@
 ## Overview
-Fighter is an Entity class that represents a fighter. Fighters can be seen as characters that the user and CPUs can acquire. This is the lowest level relation, and are matched up against each other in a Matchup game.
+Fighter is an [Entity](https://github.com/lognog2/Matchup-League/wiki/Entities) class that represents a fighter. Fighters can be seen as characters that the user and CPUs can acquire. This is the lowest level relation, and are matched up against each other in a Matchup game.
 
 Fighter contains these variables:
 - `int FID` Primary key; an auto-generated integer that uniquely identifies a fighter.
