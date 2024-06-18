@@ -11,4 +11,4 @@ A team is an [Entity](https://github.com/lognog2/Matchup-League/wiki/Entities) c
 - `League league` Many-to-one; The [league](https://github.com/lognog2/Matchup-League/wiki/League) this team is part of.
 - `List<Fighter> fighterList` One-to-many; The [fighters](https://github.com/lognog2/Matchup-League/wiki/Fighter) that are on this team.
 - `Player player` One-to-one; The [player](https://github.com/lognog2/Matchup-League/wiki/Player) that controls this team.
-- `List<Game> schedule` Many-to-many, the list of [games](https://github.com/lognog2/Matchup-League/wiki/Game) this team has played or will play. Since this is a many-to-many relation, a separate table is created, called schedule (Not to be confused with the gen class Schedule).
+- `List<Game> schedule` Many-to-many; the list of [games](https://github.com/lognog2/Matchup-League/wiki/Game) this team has played or will play. Since this is a many-to-many relation, a separate table is created, called schedule (Not to be confused with the gen class Schedule).
