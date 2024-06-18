@@ -1,5 +1,5 @@
 ## Overview
-A game is an Entity that represents a single game.
+Game is an Entity class that represents a single game.
 
 ### Variables
 - `int GID` Primary key; Auto-generated integer that uniquely identifies a game.
