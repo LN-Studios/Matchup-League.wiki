@@ -1,5 +1,5 @@
 ## Overview
-Fighter is an Entities class. This is the lowest level relation, and are the actual objects used in a Matchup game.
+Fighter is an Entity class. This is the lowest level relation, and are the actual objects used in a Matchup game.
 
 Fighter contains these variables:
 - `int FID` Primary key; an auto-generated integer that uniquely identifies a fighter.
