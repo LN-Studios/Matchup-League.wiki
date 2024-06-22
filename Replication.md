@@ -4,7 +4,7 @@ How the raffle selection works: All rarity values are added together, then a ran
 
 Example: Say we had Fighters A with rarity 10, B with rarity 50, and C with rarity 1. The program picks a random number from 1 to 61, let’s say 30. The program will begin with a holding number starting at 0. On the first iteration, the holding number increases by A’s rarity, which is 10. This is still lower than 30, so the program repeats with B, whose rarity is 50. The holding number increases to 60, which is higher than 30, so B is chosen to be replicated.
 
-Rarity values:
+### Rarity values
 - 0: Unique fighter (will never replicate)
 - 1+: Generic fighter (higher number means more common)
 - -1: Replicated fighter
