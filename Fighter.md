@@ -1,9 +1,8 @@
 ## Overview
 Fighter is an [Entity](https://github.com/lognog2/Matchup-League/wiki/Entities) class that represents a fighter. Fighters can be seen as characters that the user and CPUs can acquire. This is the lowest level relation, and are matched up against each other in a Matchup game.
 
-Fighter contains these variables:
+## Variables
 - `int FID` Primary key; an auto-generated integer that uniquely identifies a fighter.
-- `Team team` Many-to-one; The team that the fighter is a part of. If not on a team, this value is null.
 - `String name` The name of the fighter. Not a key, since multiple generic fighters may have the same name.
 - `char[] types` An array of characters; each character represents a type.
 - `int base` The base power of this fighter.
@@ -12,6 +11,8 @@ Fighter contains these variables:
 - `char wkVal` The weakness type of this fighter.
 - `char wkVal` The weakness value of this fighter. This value should be positive, it is flipped negative elsewhere in the code.
 - `int rarity` How often this fighter is [replicated](https://github.com/lognog2/Matchup-League/wiki/Replication). If zero, this is a unique fighter and can't be replicated.
+### Foreign Keys
+- `Team team` Many-to-one; The [team](https://github.com/lognog2/Matchup-League/wiki/Team) that the fighter is a part of. If not on a team, this value is null.
 
 ## Construction
 ### From csv file
