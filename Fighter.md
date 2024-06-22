@@ -11,7 +11,7 @@ Fighter contains these variables:
 - `int strVal` The strength value of this fighter.
 - `char wkVal` The weakness type of this fighter.
 - `char wkVal` The weakness value of this fighter. This value should be positive, it is flipped negative elsewhere in the code.
-- `int rarity` Rarity of this fighter in replication. If zero, this is a unique fighter and can't be replicated.
+- `int rarity` [Rarity](https://github.com/lognog2/Matchup-League/wiki/Rarity) of this fighter in replication. If zero, this is a unique fighter and can't be replicated.
 
 ## Construction
 ### From csv file
