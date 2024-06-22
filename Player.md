@@ -3,7 +3,7 @@ Player is an [Entity](https://github.com/lognog2/Matchup-League/wiki/Entities) c
 
 ## Variables
 - `String name` Player name, CPU players should end with "(CPU)" (Primary Key)
-- `int strategy` Fighter selection [strategy](https://github.com/lognog2/Matchup-League/Player##Strategy); also denotes whether player is a CPU or a user
+- `int strategy` Fighter selection [strategy](https://github.com/lognog2/Matchup-League/wiki/Player#strategy); also denotes whether player is a CPU or a user
 ### Foreign Keys
 - `Team team` One-to-one; [Team](https://github.com/lognog2/Matchup-League/Team) that this player is associated with
 
