@@ -10,7 +10,8 @@ Player is an [Entity](https://github.com/lognog2/Matchup-League/wiki/Entities) c
 ## Strategy
 Each player has a strategy which determines the order in which they play their fighters in a game.
 
-Strategy code (using default 5 FPG):
+### Strategy values 
+(using default 5 FPG):
 - -1: Bye player
 - 0: Complete random {?, ?, ?, ?, ?}
 - 1: Best-worst {1, 2, 3, 4, 5}
